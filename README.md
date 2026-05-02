@@ -1,6 +1,6 @@
 # MediCore — Enterprise Health Platform
 
-A production-grade B2B Healthcare SaaS frontend built with Vite + React 18 + TypeScript, styled to Awwwards-quality from Google Stitch design exports.
+A production-grade B2B Healthcare SaaS frontend built with Vite + React 18 + TypeScript.
 
 ## Tech Stack
 
